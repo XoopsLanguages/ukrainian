@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Прапор (необов\'язково)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Автоматичний прапор (на основі мови)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Прапор призначається автоматично. Виберіть локальний PNG із зображень/прапорів, щоб замінити його, або очистіть назву файлу, щоб відновити автоматичний вибір.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Прапор призначається автоматично. Виберіть інший із images/flags або автоматичний прапор, щоб повернутися до нього.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Завантажити результати');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Скачав і встановив');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP надіслано в браузер (не встановлено)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Вихідні файли %d оно
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Попередній перегляд коду');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Фільтрувати за назвою або кодом мови');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Вибрано (включаючи приховані рядки):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Показувати новим відвідувачам мову їхнього браузера, якщо її тут увімкнено');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Інакше нові відвідувачі бачать мову за умовчанням. Блок вибору мови та мова в профілі користувача завжди мають пріоритет.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Очистити кеш перекладу');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Оновити переклади після редагування вручну. Також очищає весь кеш виведених даних Smarty.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Кеш-пам’ять перекладу та відтвореного результату Smarty очищено.');

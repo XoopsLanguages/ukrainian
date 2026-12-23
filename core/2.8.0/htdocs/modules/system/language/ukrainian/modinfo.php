@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Увімкніть вбудовану с
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Увімкнути адміністрування мов');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Керуйте реєстром локалей, мовними пакетами, перевірками стану та перевизначеннями перекладу сайту.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Починати мовою браузера');
 define('_MI_SYSTEM_BNAME14', 'Перемикач мови');
