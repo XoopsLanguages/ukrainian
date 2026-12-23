@@ -6,7 +6,7 @@
 // License
 define('LICENSE_NOT_WRITEABLE', 'License is %s . <br/><span style="colour:#ff0000">Make ../include/license.php Writable</span>');
 define('LICENSE_IS_WRITEABLE', 'Ліцензія %s');
-define('_INSTALL_WEBMASTER', 'Вебмайстрам');
+define('_INSTALL_WEBMASTER', 'Вебмайстри');
 define('_INSTALL_WEBMASTERD', 'Веб-майстри цього сайту');
 define('_INSTALL_REGUSERS', 'Зареєстровані користувачі');
 define('_INSTALL_REGUSERSD', 'Група зареєстрованих користувачів');
