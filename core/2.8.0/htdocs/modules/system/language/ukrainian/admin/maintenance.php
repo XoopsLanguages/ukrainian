@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Перевірити таблицю(і
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Проаналізувати таблицю(і)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'запис(и)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Оптимізувати таблицю(і)');
+
+// ---- scaffolded for [ukrainian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Не вдалося створити чи захистити каталог дампів, тому дамп не записано.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Дамп записано, але його права доступу не вдалося обмежити власником (0600). Перевірте файл, перш ніж залишати його на сервері.');

@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'Якщо вам потрібна додатков
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Пакети Composer');
+
+// ---- scaffolded for [ukrainian] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Редактори');
+define('_OXYGEN_DARK_MODE', 'Темний режим');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Жодне опубліковане попередження про безпеку не стосується встановленої версії (перевірено через Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Перевірка попереджень про безпеку недоступна.');

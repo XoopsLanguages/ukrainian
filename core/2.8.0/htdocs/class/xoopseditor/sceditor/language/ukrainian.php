@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Ширина:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Висота:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Посилання на вікі');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Сторінка вікі:');
+
+// ---- scaffolded for [ukrainian] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3-аудіо');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'URL-адреса MP3 (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Не вдалося завантажити зображення:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Зображення більше, ніж дозволяє ця категорія зображень.');

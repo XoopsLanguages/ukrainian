@@ -50,3 +50,8 @@ define('_BANNERS_LOGIN_OK', 'OK');
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Вихід із рекламної панелі');
+
+// ---- scaffolded for [ukrainian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Вийти із клієнтської зони банерів?');
+define('_BANNERS_LOGGED_OUT', 'Ви вийшли із клієнтської зони банерів.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Надіслати статистику банера %d на електронну адресу вашого облікового запису?');

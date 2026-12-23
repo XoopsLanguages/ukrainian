@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Двофакторна автентифікац�
 define('_MD_AM_TWOFACTORMODEDSC', '«Вимкнено» призупиняє кожну перевірку другого фактора, зберігаючи реєстрацію кожного учасника. «Необов\'язково» дозволяє учасникам зареєструвати застосунок автентифікації або коди електронною поштою, і перевіряє вже зареєстрованих учасників.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Вимкнено (призупинено)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Необов\'язково');
+
+// ---- scaffolded for [ukrainian] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Редактори');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Кнопки панелі інструментів SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Кнопки, що відображаються на панелі інструментів SCEditor. Вони зберігають стандартний порядок і групування; зніміть позначку з кнопки, щоб приховати її. Кнопка mp3 з’являється, лише коли розширення mp3 увімкнено в config.php textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Плагіни SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Необов’язкові плагіни SCEditor для завантаження: autosave (відновлює ненадісланий текст), autoyoutube (перетворює вставлені посилання YouTube на відео), plaintext (вставлення як звичайного тексту), undo (історія скасування/повтору).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Увімкнути смайлики в SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Показує кнопку смайликів і під час введення перетворює коди смайлів на зображення. Смайли беруться з розділу Система > Смайли.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Дозволити змінювати розмір SCEditor?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Дає змогу користувачам змінювати розмір редактора, перетягуючи його нижній край.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Збільшувати SCEditor разом із вмістом?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Автоматично збільшує висоту редактора в міру зростання тексту.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Увімкнути перевірку правопису в SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Використовує засіб перевірки правопису браузера під час введення.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Ширина SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Ширина за замовчуванням, наприклад 100% або 600px. Модуль, який задає власну ширину, зберігає її.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Висота SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Висота за замовчуванням, наприклад 400px. Модуль, який задає власну висоту, зберігає її.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Категорія для зображень, перетягнутих в SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID категорії зображень, до якої потрапляють зображення, перетягнуті або вставлені в редактор (див. Система > Зображення). 0 вимикає цю функцію. Перетягувати зображення можуть лише користувачі, що увійшли в систему та мають право завантажувати файли до цієї категорії.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Типова для сайту —');

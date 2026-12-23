@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Посилання');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Елементи');
+
+// ---- scaffolded for [ukrainian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Жодне опубліковане попередження про безпеку не стосується встановленої версії (перевірено через Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Перевірка попереджень про безпеку недоступна.');

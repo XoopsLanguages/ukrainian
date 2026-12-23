@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [ukrainian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Показати пароль');
+define('_HIDE_PASSWORD', 'Приховати пароль');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Обліковий запис не збережено: не вдалося прочитати його поточний рівень. Спробуйте ще раз.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Обліковий запис не активовано: не вдалося забути його запам’ятовані пристрої. Спробуйте ще раз.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Обліковий запис не збережено: його рівень тим часом змінив хтось інший. Перезавантажте обліковий запис і спробуйте ще раз.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Не вдалося зберегти обліковий запис.');

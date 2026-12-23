@@ -37,3 +37,6 @@ define('_CONTINUE', 'Продовжити');
 define('XOOPS_ERROR_ENCOUNTERED', 'Помилка');
 define('XOOPS_ERROR_SEE_BELOW', 'Перегляньте повідомлення нижче.');
 define('_FILE_ACCESS_ERROR', 'Не вдалося отримати доступ до файлу %s');
+
+// ---- scaffolded for [ukrainian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Перемкнути навігацію');

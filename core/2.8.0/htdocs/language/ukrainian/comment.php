@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Вимкнути коментарі');
 define('_CM_USER', 'Ім\'я');
 define('_CM_EMAIL', 'Електронна пошта');
 define('_CM_URL', 'Сайт');
+
+// ---- scaffolded for [ukrainian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Не вдалося зберегти коментар.');

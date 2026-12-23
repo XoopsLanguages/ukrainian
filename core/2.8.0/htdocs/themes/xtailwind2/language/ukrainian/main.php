@@ -37,3 +37,33 @@ define('THEME_INBOX_LINK', 'Натисніть тут, щоб перегляну
 
 // Toolbar
 define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Редагувати цей блок');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Редагування блоків');
+define('THEME_TOOLBAR_SETTINGS', 'Налаштування');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Конфігурація системи');
+define('THEME_TOOLBAR_PREFERENCES', 'Параметри');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Системний модуль');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Загальні налаштування');
+define('THEME_TOOLBAR_MENUS', 'Меню');
+define('THEME_TOOLBAR_LANGUAGES', 'Мови');
+define('THEME_TOOLBAR_TOOLS', 'Інструменти');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Параметри системи');
+define('THEME_TOOLBAR_MODULES', 'Модулі');
+define('THEME_TOOLBAR_BLOCKS', 'Блоки');
+define('THEME_TOOLBAR_TEMPLATES', 'Шаблони');
+define('THEME_TOOLBAR_MAINTENANCE', 'Обслуговування');
+define('THEME_TOOLBAR_DEBUGMODE', 'Режим налагодження');
+define('THEME_TOOLBAR_THIS_MODULE', 'Цей модуль');
+define('THEME_TOOLBAR_USER_TOOLS', 'Користувач');
+define('THEME_TOOLBAR_USERS', 'Користувачі');
+define('THEME_TOOLBAR_GROUPS', 'Групи');
+define('THEME_TOOLBAR_RANKS', 'Звання');
+define('THEME_TOOLBAR_FIND', 'Пошук');
+define('THEME_TOOLBAR_MAIL', 'Пошта');
+define('THEME_TOOLBAR_COMMENTS', 'Коментарі');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Зображення');
+define('THEME_TOOLBAR_IMAGES', 'Зображення');
+define('THEME_TOOLBAR_AVATARS', 'Аватари');
+define('THEME_TOOLBAR_SMILIES', 'Смайлики');
+define('THEME_TOOLBAR_BANNERS', 'Банери');

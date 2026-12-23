@@ -11,7 +11,7 @@ define('_AM_TH_АГЕНТ', 'AGENT');
 define('_AM_TH_TYPE', 'Тип');
 define('_AM_TH_DESCRIPTION', 'Опис');
 define('_AM_TH_BADIPS','Bad IPs<br /><br /><span style="font-weight:normal;">Write each IP a line<br />blank means all IPs are allowed</span>');
-define('_AM_TH_GROUP1IPS','Allowed IPs for Group=1<br /><br /><span style="font-weight:normal;">Write each IP a line.<br />192.168. means 192.168.*<br />blank means all IPs are allowed</span>');
+define('_AM_TH_GROUP1IPS','Дозволені IP-адреси для Group=1<br><br><span style="font-weight:normal;">Вводьте по одній адресі або префіксу в рядок. Префікси закінчуються крапкою або двокрапкою (192.168. або 2001:db8:).<br>Вкажіть свою поточну IP-адресу або залиште поле порожнім, щоб дозволити всі IP-адреси.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Компактний журнал');
 define('_AM_BUTTON_COMPACTLOG', 'Стиснути!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Дубльовані записи (IP,Тип) буде видалено');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Остання година');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [ukrainian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Жоден зі списків не збережено. Введіть дійсні адреси або префікси групи 1, що містять вашу поточну IP-адресу, або залиште поле порожнім, щоб дозволити всі IP-адреси.');

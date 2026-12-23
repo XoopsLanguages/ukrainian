@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', 'Блок «Вміст, що о�
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Висота блока (рядки)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Мова');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Відображення мов');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Сітка прапорів');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Прапори та самоназви');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Лише самоназви');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Випадний список');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Стовпці (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Ширина прапора в пікселях (16–48)');
